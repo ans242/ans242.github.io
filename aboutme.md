@@ -23,3 +23,9 @@ Feel free to explore my portfolio to see what I’ve been working on!
 
 
 <img src="{{ site.baseurl }}/assets/images/pilotpic.jpeg" alt="plane" class="project-image" style="width:100%;">
+
+
+<div class="home-projects" markdown="0">
+  <h2>Projects</h2>
+  {% include project-gallery.html %}
+</div>

@@ -18,15 +18,15 @@ $base-font-size: 16px;
 // $streamlit-subtle-text: #555761;
 
 // === Cornell DBF – Big Red Classic (Light)
-$streamlit-bg:            #F8FAFC;  // page background
+$streamlit-bg:            #fbf9f4;  // page background
 $streamlit-content-bg:    #FFFFFF;  // cards/content blocks
 $streamlit-sidebar-bg:    #FFFFFF;
-$streamlit-text-color:    #1F2937;  // slate-800
-$streamlit-heading-color: #0F172A;  // slate-900
-$streamlit-accent-color:  #B31B1B;  // Cornell Red
-$streamlit-accent-hover:  #911515;  // darker for hover/focus
-$streamlit-border-color:  #E5E7EB;  // light gray
-$streamlit-subtle-text:   #6B7280;  // slate-500
+$streamlit-text-color:    #513628;  // slate-800
+$streamlit-heading-color: #3b281e;  // slate-900
+$streamlit-accent-color:  #2f4655;  // Cornell Red
+$streamlit-accent-hover:  #7a2233;  // darker for hover/focus
+$streamlit-border-color:  #e6ddd0;  // light gray
+$streamlit-subtle-text:   #6a4735;  // slate-500
 
 // Optional secondary accent (blueprint vibe for charts/tags)
 $secondary-accent-color:  #2563EB;
@@ -517,4 +517,51 @@ p {
             }
         }
     }
+}
+
+
+/* ===== Job portfolio theme: navy, earth tones, stars and plane ===== */
+body { display: block; font-family: "Inter", -apple-system, sans-serif; }
+.site-container { flex-direction: column; }
+h1, h2, h3 { font-family: "Fraunces", Georgia, serif; }
+
+.hero { background: #b0b698; color: #1d1a14; }
+.hero-inner { position: relative; max-width: 1000px; margin: 0 auto; padding: 24px 48px; }
+.hero-home .hero-inner { min-height: 290px; }
+.hero-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.hero-name { color: #1d1a14; font-weight: 600; font-size: 14px; letter-spacing: .02em; text-transform: uppercase; text-decoration: none; }
+.hero .site-nav ul { display: flex; flex-wrap: wrap; gap: 6px; }
+.hero .site-nav li { margin: 0; }
+.hero .site-nav a { color: #1d1a14; font-size: 14px; font-weight: 600; padding: 6px 12px; }
+.hero .site-nav a:hover { background: rgba(255,250,240,.5); color: #1d1a14; transform: none; box-shadow: none; }
+.hero .site-nav a.active { background: #2f4655; color: #fffaf0; }
+.hero-headline { position: relative; z-index: 1; font: 700 50px/1.15 "Fraunces", Georgia, serif; margin: 56px 0 12px; max-width: 580px; }
+.hero-headline span { color: #5e2c10; }
+.hero-sub { position: relative; z-index: 1; font-size: 17px; margin: 0; max-width: 580px; }
+.hero-art { position: absolute; right: 22px; top: 61px; width: 370px; height: 215px; }
+
+.hero-stripe { display: flex; height: 12px; }
+.hero-stripe i { flex: 1; background: #7e3e1a; }
+.hero-stripe i:nth-child(2) { background: #6a4735; }
+.hero-stripe i:nth-child(3) { background: #9a9473; }
+.hero-stripe i:nth-child(4) { background: #2f4655; }
+.hero-stripe i:nth-child(5) { background: #b0b698; }
+
+.main-content-area { margin: 0 auto; width: 100%; max-width: 1000px; box-sizing: border-box; padding: 24px 48px; }
+.content-wrapper { box-sizing: border-box; background: transparent; box-shadow: none; padding: 0; min-height: 0; }
+.page-content .page-header h1, .project-detail .page-header h1 { border-bottom-color: #7e3e1a; }
+
+.mini-plane { width: 70px; height: 40px; vertical-align: middle; margin-left: 8px; }
+.home-projects { clear: both; margin-top: 2.5em; }
+
+.project-gallery .project-card, .report-gallery .report-card { border: 2px solid #6a4735; border-radius: 18px; }
+.project-gallery .project-card img { border-bottom: 0; }
+
+@media (max-width: 900px) {
+  .hero-art { display: none; }
+}
+@media (max-width: 700px) {
+  .hero-inner, .main-content-area { padding-left: 20px; padding-right: 20px; }
+  .hero-headline { font-size: 36px; margin-top: 32px; }
+  .image-wrapper, .image-wrapper-large { float: none; width: auto; margin: 0 0 20px; }
 }
