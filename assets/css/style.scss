@@ -412,7 +412,7 @@ p {
 // Reports gallery
 .report-gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   gap: 25px;
   margin-top: 2em;
 
@@ -438,7 +438,7 @@ p {
 
     .report-icon {
       width: 95%;
-      height: 400px; // Fixed height for consistent image size
+      height: 300px; // Fixed height for consistent image size
       object-fit: contain;
       margin: 1e auto;
       display: block;
