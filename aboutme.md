@@ -8,7 +8,7 @@ permalink: /
   <img src="{{ site.baseurl }}/assets/images/DBFheadshot23.jpg" alt="Alex Shuey" class="profile-image">
 </div>
 
-Hi, nice to meet you! I’m Alex.
+Hi, nice to meet you!
 
 I’m a senior studying Mechanical Engineering at Cornell with a lifelong passion for aviation. Ever since my first flight at age ten, I’ve been fascinated by how engineering can push the boundaries of what’s possible. My biggest dream is to someday help make the aerospace and energy industries more sustainable.
 
