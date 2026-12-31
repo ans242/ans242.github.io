@@ -556,6 +556,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; }
 
 .project-gallery .project-card, .report-gallery .report-card { border: 2px solid #6a4735; border-radius: 18px; }
 .project-gallery .project-card img { border-bottom: 0; }
+.project-gallery .project-card h3 { font-family: inherit; }
 
 @media (max-width: 900px) {
   .hero-art { display: none; }
