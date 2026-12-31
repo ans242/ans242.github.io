@@ -262,7 +262,7 @@ permalink: /cv/
 </div>
 
 <div class="resume-download">
-    <a href="{{ site.baseurl }}/assets/files/DecemberAlexShueyResume.pdf" class="download-button" download>
+    <a href="{{ site.baseurl }}/assets/files/AlexShueyResume.pdf" class="download-button" download>
         Download Resume (PDF)
     </a>
 </div>
